@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Raihan Syeka Pramukastie - UI/UX Designer & Backend Web Developer |
+      Portfolio
+    </title>
+    <meta
+      name="description"
+      content="Portfolio of Raihan Syeka Pramukastie - UI/UX Designer & Backend Web Developer from Lembang, Indonesia."
+    />
+    <meta name="author" content="Raihan Syeka Pramukastie" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="shortcut icon"
+      href="assets/images/icon.png"
+      type="image/x-icon"
+    />
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css" />
+  </head>
+  <body id="home">
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Raihan Syeka Pramukastie</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-danger py-5">
+      <div class="container">
+        <div class="text-center text-white mb-5">
+          <h2 class="display-4 fw-bold">My Projects</h2>
+          <p class="lead">Showcasing all my projects here:</p>
+        </div>
+
+        <div class="carousel-container position-relative">
+          <div class="carousel-wrapper overflow-hidden">
+            <div class="carousel-track d-flex" id="carouselTrack">
+              <div class="carousel-slide">
+                <a
+                  href="https://github.com/rehaansekap/DliLearn/"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card h-100 shadow">
+                    <img
+                      src="assets/images/dlilearn.jpeg"
+                      class="card-img-top"
+                      alt="Dlilearn Website"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title fw-bold">Dlilearn</h5>
+                      <p class="card-text text-justify">
+                        Full‑stack Problem‑Based Learning platform: Laravel
+                        backend + React/Inertia (Vite) frontend, featuring
+                        mission workflows, code experimentation (native C++
+                        runner), group submissions, teacher monitoring, and
+                        two‑factor authentication.
+                      </p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <div class="carousel-slide">
+                <a
+                  href="https://github.com/rehaansekap/PramLearn-Platform/"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card h-100 shadow">
+                    <img
+                      src="assets/images/pramlearn.png"
+                      class="card-img-top"
+                      alt="Pramlearn - Adaptive Learning Platform"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title fw-bold">
+                        Pramlearn - Adaptive Learning Platform
+                      </h5>
+                      <p class="card-text text-justify">
+                        PramLearn is an adaptive web-based learning platform
+                        that integrates the ARCS model (Attention, Relevance,
+                        Confidence, Satisfaction) with the Teams Games
+                        Tournament (TGT) method to enhance student motivation
+                        and engagement in learning.
+                      </p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+
+              <div class="carousel-slide">
+                <a
+                  href="https://github.com/rehaansekap/QR-Verification-System/"
+                  target="_blank"
+                  class="text-decoration-none"
+                >
+                  <div class="card h-100 shadow">
+                    <img
+                      src="assets/images/qrverification.jpeg"
+                      class="card-img-top"
+                      alt="QR Verification System"
+                    />
+                    <div class="card-body">
+                      <h5 class="card-title fw-bold">QR Verification System</h5>
+                      <p class="card-text text-justify">
+                        Modern QR Code verification system built with PERN Stack
+                        (PostgreSQL, ExpressJS, ReactJS + Vite, NodeJS).
+                      </p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <button class="carousel-btn carousel-prev" id="prevBtn">
+            &#10094;
+          </button>
+          <button class="carousel-btn carousel-next" id="nextBtn">
+            &#10095;
+          </button>
+
+          <div class="carousel-dots text-center mt-4" id="carouselDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-light py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <h2 class="display-4 fw-bold text-center mb-2">About Me</h2>
+            <p class="text-center text-muted lead mb-4">
+              You can read about me down here:
+            </p>
+            <div class="row justify-content-center mb-3">
+              <div class="col-auto text-center">
+                <img
+                  src="assets/images/avatar.png"
+                  class="rounded-circle img-thumbnail border-white shadow-lg"
+                  alt="Raihan Syeka Pramukastie"
+                />
+                <h1 class="mt-4 fw-bold">Raihan Syeka Pramukastie</h1>
+                <p class="lead text-muted">
+                  Backend Web Developer | UI/UX Designer
+                </p>
+              </div>
+            </div>
+            <p class="text-justify">
+              Hello there! I'm a recent Computer Science Education graduate from
+              UPI, deeply passionate about the blend of creativity and logic in
+              the tech world. For me, fields like UI/UX Design, Graphic Design,
+              Backend Development, and even Network Engineering a field that's
+              been my foundation since vocational high school are a vast canvas
+              for creation. As a JavaScript enthusiast, I'm always excited to
+              tinker with and explore new things in both the frontend and
+              backend ecosystems.
+            </p>
+            <p class="text-justify">
+              My learning journey didn't just stop at graduation. I'm an active
+              self-learner and have taken various courses to dive deeper into
+              technologies like Python (Django), PHP (Laravel), Next.js,
+              Express.js, Node.js, React.js, and a range of databases (MySQL,
+              PostgreSQL, MongoDB).
+            </p>
+            <p class="text-justify">
+              Here are a few missions I've accomplished so far:
+              <br />- Foundations in Networking: Built a strong foundation since
+              vocational high school majoring in Computer & Network Engineering,
+              where I got hands-on experience configuring IoT devices during an
+              internship (PKL) at PPTIK ITB. This expertise is also validated by
+              my MikroTik (MTCNA) certification. <br />- Academic Mission: Built
+              a web-based LMS for my thesis, integrating Clustering & Genetic
+              Algorithms to create more effective and personalized study groups.
+              <br />- Design Mission: Won 3rd place in a UI/UX competition with
+              the Fluentify project. I then applied and sharpened my design
+              skills during an internship, crafting the UI/UX for an IoT device
+              dashboard (NEXTAction) and a food reservation app (TREats).
+              <br />- Leadership Mission: Led the Marketing department at GenBI
+              UPI, where I not only handled design and web development but also
+              successfully boosted insights across our social media platforms.
+            </p>
+            <p class="text-justify">
+              Now, I'm ready for my first professional adventure! I'm looking
+              for opportunities to grow as a UI/UX Designer, Graphic Engineer,
+              Junior Backend Developer (especially with JavaScript!), or Network
+              Engineer. If you're looking for fresh talent who brings technical
+              skills, a huge dose of curiosity, and positive energy to the team,
+              I'd be thrilled to chat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+      <div class="container">
+        <div class="text-center">
+          <p class="mb-0">
+            <a
+              href="https://github.com/rehaansekap"
+              target="_blank"
+              class="footer-link"
+              >Raihan Syeka Pramukastie</a
+            >
+            | &copy; <span id="currentYear"></span> All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- bootstrap js -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- local js -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
